@@ -87,6 +87,8 @@ p { margin: 0; text-wrap: pretty; }
 [id] { scroll-margin-top: 92px; }
 
 /* Header */
+.maintenance-notice { padding: 16px 0; background: var(--sunken); border-bottom: 1px solid var(--border); font-size: 0.9375rem; line-height: 1.6; }
+.maintenance-notice a { color: var(--text); text-decoration-line: underline; }
 .site-header { position: sticky; top: 0; z-index: 10; background: var(--surface); border-bottom: 1px solid var(--border); }
 .nav { display: flex; align-items: center; gap: 12px; min-height: 68px; }
 .brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 650; font-size: 1.1875rem; letter-spacing: -0.03em; min-height: 44px; }

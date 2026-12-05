@@ -1,5 +1,7 @@
 # Botbench website
 
+> **Historical project — maintenance ended 5 December 2026.** These pages preserve Botbench's product documentation, examples and recordings. Current work continues in [LangSpan](https://langspan.dev/) and [LangSpan Skills](https://github.com/Langspan/skills).
+
 The pages at https://botbenchhq.github.io/. Plain HTML, CSS and JavaScript, served by GitHub Pages from the top folder of `main`. Nothing to install to read or change a page.
 
 ## Change a page
