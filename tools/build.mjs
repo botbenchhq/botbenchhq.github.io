@@ -137,6 +137,9 @@ ${file === 'get-started.html' ? '' : btn('Build from source', 'get-started.html'
 </div>
 </div></header>
 <main id="main">
+<aside class="maintenance-notice" aria-label="Project status"><div class="wrap">
+<p><strong>Historical project.</strong> Botbench maintenance ended on 5 December 2026. These pages preserve its documentation, examples and recordings. Current work: <a href="https://langspan.dev/">LangSpan</a> and <a href="https://github.com/Langspan/skills">LangSpan Skills</a>.</p>
+</div></aside>
 ${body}
 ${end ? closing : ''}
 </main>
